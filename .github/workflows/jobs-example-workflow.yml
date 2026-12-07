@@ -24,4 +24,4 @@ jobs:
 
     steps:
       - name: Use version from build job
-        run: echo "Version is ${{ steps.version.outputs.number }}"
+        run: echo "Version is ${{ needs.build.outputs.number }}"
