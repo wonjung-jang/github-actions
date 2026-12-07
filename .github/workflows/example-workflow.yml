@@ -4,11 +4,11 @@ on: push
 
 jobs:
   build:
-    runs-on: ubunt-latest
+    runs-on: ubuntu-latest
 
-  steps:
-    - name: Hi
-      run: echo "hi github actions!"
+    steps:
+      - name: Hi
+        run: echo "hi github actions!"
 
-    - name: Check
-      run: uname -a
+      - name: Check
+        run: uname -a
