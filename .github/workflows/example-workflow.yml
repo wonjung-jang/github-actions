@@ -12,3 +12,13 @@ jobs:
 
       - name: Check OS
         run: uname -a
+
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Information Runner
+        run: |
+          hostname
+          whoami
+          pwd
+          uname -a
