@@ -5,7 +5,8 @@ on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
-    outputs: ${{ steps.version.outputs.number }}
+    outputs:
+      version: ${{ steps.version.outputs.number }}
 
     steps:
       - name: Create File
