@@ -10,5 +10,5 @@ jobs:
       - name: Hi
         run: echo "hi github actions!"
 
-      - name: Check
+      - name: Check OS
         run: uname -a
