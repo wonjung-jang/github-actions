@@ -1,0 +1,21 @@
+name: jobs-example-workflow
+
+on: workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Create File
+        run: |
+          echo "hi from build job" > result.txt
+          cat result.txt
+
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Read file
+        run: cat result.txt
+        
