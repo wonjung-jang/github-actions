@@ -10,9 +10,6 @@ jobs:
       - name: Hi
         run: echo "hi github actions!"
 
-      - name: Check OS
-        run: uname -a
-
       - name: Checkout code
         uses: actions/checkout@v4
 
