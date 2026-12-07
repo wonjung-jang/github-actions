@@ -5,6 +5,7 @@ on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs: ${{ steps.version.outputs.number }}
 
     steps:
       - name: Create File
@@ -22,5 +23,5 @@ jobs:
     needs: build
 
     steps:
-      - name: Read file
-        run: cat result.txt
+      - name: Use version from build job
+        run: echo "Version is ${{ steps.version.outputs.number }}"
