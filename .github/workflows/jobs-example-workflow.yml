@@ -35,7 +35,7 @@ jobs:
       - name: Use version from build job
         run: echo "Version is ${{ needs.build.outputs.version }}"
       - name: Download result file
-        uses: artifact/download-artifact@v4
+        uses: actions/download-artifact@v4
         with:
           name: result-file
       - name: Check result file
